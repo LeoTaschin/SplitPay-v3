@@ -16,6 +16,7 @@ export const colors = {
 
   dark: {
     background: '#121212',
+    surface: '#1E1E1E',
     surfaceElevation1: '#1E1E1E',
     surfaceElevation2: '#2C2C2C',
     surfaceAccent: '#1B5E20',
@@ -31,9 +32,63 @@ export const theme = {
   radius: { sm: 8, md: 12, lg: 16, xl: 24 },
   spacing: (n: number) => n * 4,
   typography: {
-    h1: { fontSize: 24, fontWeight: '700' as const },
-    h2: { fontSize: 20, fontWeight: '600' as const },
-    body: { fontSize: 16, fontWeight: '400' as const },
-    small: { fontSize: 14, fontWeight: '400' as const },
+    // Headlines
+    h1: { 
+      fontSize: 28, 
+      fontWeight: '700' as const,
+      fontFamily: 'NunitoSans_700Bold',
+      lineHeight: 36,
+    },
+    h2: { 
+      fontSize: 24, 
+      fontWeight: '600' as const,
+      fontFamily: 'NunitoSans_600SemiBold',
+      lineHeight: 32,
+    },
+    h3: { 
+      fontSize: 20, 
+      fontWeight: '600' as const,
+      fontFamily: 'NunitoSans_600SemiBold',
+      lineHeight: 28,
+    },
+    // Body text
+    body: { 
+      fontSize: 16, 
+      fontWeight: '400' as const,
+      fontFamily: 'NunitoSans_400Regular',
+      lineHeight: 24,
+    },
+    bodyMedium: { 
+      fontSize: 16, 
+      fontWeight: '500' as const,
+      fontFamily: 'NunitoSans_500Medium',
+      lineHeight: 24,
+    },
+    // Small text
+    small: { 
+      fontSize: 14, 
+      fontWeight: '400' as const,
+      fontFamily: 'NunitoSans_400Regular',
+      lineHeight: 20,
+    },
+    smallMedium: { 
+      fontSize: 14, 
+      fontWeight: '500' as const,
+      fontFamily: 'NunitoSans_500Medium',
+      lineHeight: 20,
+    },
+    // Button text
+    button: { 
+      fontSize: 16, 
+      fontWeight: '600' as const,
+      fontFamily: 'NunitoSans_600SemiBold',
+      lineHeight: 24,
+    },
+    buttonLarge: { 
+      fontSize: 18, 
+      fontWeight: '600' as const,
+      fontFamily: 'NunitoSans_600SemiBold',
+      lineHeight: 24,
+    },
   },
 };
