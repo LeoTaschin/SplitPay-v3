@@ -4,6 +4,7 @@ import {
   StyleSheet,
   Animated,
   StatusBar,
+  Dimensions,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '@/styles/ThemeProvider';
@@ -12,6 +13,8 @@ import { createScaleUpAnimation, createFadeOutBackgroundAnimation } from '@/lib/
 interface SplashScreenProps {
   onFinish: () => void;
 }
+
+const { width } = Dimensions.get('window');
 
 export default function SplashScreen({ onFinish }: SplashScreenProps) {
   const { palette } = useTheme();
